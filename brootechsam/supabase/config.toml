@@ -1,0 +1,25 @@
+# Configuração do Supabase para o SAM (Sistema de Automação Modular)
+
+[project]
+# Substitua pelos seus valores do Supabase
+project_id = "ypixoxomtyoejxndmknt"
+
+[api]
+enabled = true
+
+[db]
+# Configurações do banco de dados PostgreSQL
+port = 5432
+
+[auth]
+# Configurações de autenticação
+enabled = true
+
+[storage]
+enabled = true
+
+[realtime]
+enabled = true
+
+[edge_runtime]
+policy = "per_request"
